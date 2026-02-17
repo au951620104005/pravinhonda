@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pravin honda linktree</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --primary-blue: #003da5;
+            --bg-gray: #e9eef2;
+            --btn-bg: #ffffff;
+            --text-color: #003da5;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px 10px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #94a3b8;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 580px;
+            background-color: var(--bg-gray);
+            border-radius: 40px;
+            padding: 40px 20px;
+            text-align: center;
+            position: relative;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        /* Top Share Icon Section - Made Neater */
+        .top-icons {
+            display: flex;
+            justify-content: flex-end;
+            position: absolute;
+            top: 20px;
+            right: 20px;
+        }
+
+        .icon-circle {
+            width: 40px;
+            height: 40px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: background 0.3s;
+        }
+
+        .icon-circle:hover { background: #f8f9fa; }
+
+        /* Dual Logo Section - Cleaned up */
+        .logo-header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px; 
+            margin-top: 25px; /* Added more top space */
+            margin-bottom: 15px;
+        }
+
+        .logo-bg {
+            width: 85px;
+            height: 85px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            overflow: hidden;
+        }
+
+        .logo-bg img {
+            max-width: 80%;
+            max-height: 80%;
+            object-fit: contain;
+        }
+
+        h2 {
+            margin: 10px 0 5px;
+            color: var(--primary-blue);
+            font-size: 24px;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+        }
+
+        .bio {
+            font-size: 14px;
+            color: var(--primary-blue);
+            margin: 8px 0;
+            line-height: 1.5;
+            padding: 0 30px;
+        }
+
+        .social-row {
+            margin: 20px 0 35px;
+        }
+
+        .social-row a {
+            font-size: 26px;
+            color: var(--primary-blue);
+            margin: 0 15px;
+            text-decoration: none;
+            transition: opacity 0.2s;
+        }
+
+        .social-row a:hover { opacity: 0.8; }
+
+        .links-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .link-item {
+            display: flex;
+            align-items: center;
+            background: var(--btn-bg);
+            border-radius: 50px;
+            padding: 16px 24px;
+            text-decoration: none;
+            transition: transform 0.2s, box-shadow 0.2s;
+            cursor: pointer;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .link-item:hover { box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        .link-item:active { transform: scale(0.98); }
+
+        .link-item span {
+            flex-grow: 1;
+            color: var(--primary-blue);
+            font-weight: 600;
+            font-size: 16px;
+        }
+
+        .three-dots {
+            color: #d1d5db;
+            padding: 5px;
+        }
+
+        .footer-links {
+            margin-top: 100px;
+            font-size: 12px;
+            color: #64748b;
+            padding-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="top-icons">
+        <div class="icon-circle share-top" onclick="shareMainPage()">
+            <i class="fa-solid fa-arrow-up-from-bracket"></i>
+        </div>
+    </div>
+
+    <div class="logo-header">
+        <div class="logo-bg">
+            <img src="uploads/pravin_honda.jpeg" alt="Pravin Honda">
+        </div>
+        <div class="logo-bg">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Honda_Logo.svg" alt="Honda">
+        </div>
+    </div>
+
+    <h2>PRAVIN HONDA</h2>
+    <p class="bio"><strong>Phone:</strong> 9865 222 580</p>
+    <p class="bio"><strong>Branches:</strong> Kovilpatti, Kalugumalai, Vilathikulam, Puthiyambuthur</p>
+
+    <div class="social-row">
+        <a href="https://instagram.com/pravin_honda" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://youtube.com/@pravinhondakovilpatti" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+        <a href="https://twitter.com/Honda2WheelerIN" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+    </div>
+
+    <div class="links-wrapper">
+        <div class="link-item" onclick="window.open('https://www.instagram.com/pravin_honda/', '_blank')">
+            <span>Pravin Honda Instagram</span>
+            <i class="fa-solid fa-ellipsis three-dots" onclick="event.stopPropagation(); shareLink('Pravin Honda Instagram', 'https://www.instagram.com/pravin_honda/')"></i>
+        </div>
+         
+        <div class="link-item" onclick="window.open('https://www.youtube.com/@pravinhondakovilpatti', '_blank')">
+            <span>Pravin Honda YouTube</span>
+            <i class="fa-solid fa-ellipsis three-dots" onclick="event.stopPropagation(); shareLink('Pravin Honda YouTube', 'https://www.youtube.com/@pravinhondakovilpatti')"></i>
+        </div>
+
+        <div class="link-item" onclick="window.open('https://pravinhonda.com', '_blank')">
+            <span>Pravin Honda Website</span>
+            <i class="fa-solid fa-ellipsis three-dots" onclick="event.stopPropagation(); shareLink('Pravin Honda Website', 'https://pravinhonda.com')"></i>
+        </div>
+
+        <div class="link-item" onclick="window.open('https://www.instagram.com/pravin_honda_job/', '_blank')">
+            <span>Pravin Honda Jobs</span>
+            <i class="fa-solid fa-ellipsis three-dots" onclick="event.stopPropagation(); shareLink('Pravin Honda Jobs', 'https://www.instagram.com/pravin_honda_job/')"></i>
+        </div>
+    </div>
+
+    <div class="footer-links">
+        <p>Developed & Maintained by Bluon Tech</p> 
+    </div>
+</div>
+
+<script>
+    function shareMainPage() {
+        if (navigator.share) {
+            navigator.share({
+                title: 'Pravin Honda Links',
+                url: window.location.href
+            }).catch(console.error);
+        } else {
+            alert("Sharing not supported on this browser.");
+        }
+    }
+
+    function shareLink(title, url) {
+        if (navigator.share) {
+            navigator.share({
+                title: title,
+                text: 'Check out this link: ' + title,
+                url: url
+            }).catch(console.error);
+        } else {
+            navigator.clipboard.writeText(url);
+            alert(title + " link copied to clipboard!");
+        }
+    }
+</script>
+
+</body>
+</html>
